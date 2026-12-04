@@ -96,7 +96,7 @@ const Setting = ({ user, setUser }) => {
 
         {/* Existing profile picture and new preview */}
         <div className="flex flex-col items-center mb-6">
-          <div className="relative">
+          <div className="relative ">
             {avatar ? (
               <img
                 src={avatar}
