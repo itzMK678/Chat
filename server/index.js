@@ -4,7 +4,7 @@ import cors from "cors";
 import http from "http";
 import { Server } from "socket.io";
 import cookieParser from "cookie-parser";
-import * as cookie from "cookie";
+import * as cookie from "cookie"; 
 import jwt from "jsonwebtoken";
 import "dotenv/config";
 import path from "path";
